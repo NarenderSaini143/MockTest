@@ -15,16 +15,16 @@ Welcome to the official daily practice repository for **[GKGet (mocktest.gkget.c
 
 ## 📅 आज के महत्वपूर्ण प्रश्न (6 December 2026)
 
-1. [ऐतिहासिक कथा-साहित्य आधारित उपन्यास 'मिडनाइट्स चिल्ड्रन' के लेखक कौन हैं?](https://mocktest.gkget.com/question-answer/ऐतिहासिक-कथा-साहित्य-आधारित-उपन्यास-मिडनाइट्स-चिल्ड्रन-के-लेखक-कौन-हैं--a6ae4f67eff8437fa30f4dc03bd9019a?lang=hi)
-2. [काव्य नाटक 'चित्रा' (Chitra) की रचना किस नोबेल पुरस्कार विजेता द्वारा की गई थी?](https://mocktest.gkget.com/question-answer/काव्य-नाटक-चित्रा-chitra-की-रचना-किस-नोबेल-पुरस्कार-विजेता-द्वारा-की-गई-थी--091f877fc3824af4a426939396e62dd6?lang=hi)
-3. [पुलित्जर पुरस्कार विजेता कहानी संग्रह 'इंटरप्रेटर ऑफ मैलेडीज़' (Interpreter of Maladies) की लेखिका कौन हैं?](https://mocktest.gkget.com/question-answer/पुलित्जर-पुरस्कार-विजेता-कहानी-संग्रह-इंटरप्रेटर-ऑफ-मैलेडीज़-interpreter-of-maladies-की-लेखिका-कौन-ह--f6cd5e7896c94fa4b61a08c3a8113844?lang=hi)
-4. ['मालगुडी डेज़' (Malgudi Days) किस लेखक द्वारा लिखित लघु कहानियों का एक प्रसिद्ध संग्रह है?](https://mocktest.gkget.com/question-answer/मालगुडी-डेज़-malgudi-days-किस-लेखक-द्वारा-लिखित-लघु-कहानियों-का-एक-प्रसिद्ध-संग्रह-है--e5eb332380e740ea866db9715b8a8f2d?lang=hi)
-5. [मैन बुकर पुरस्कार विजेता उपन्यास 'द व्हाइट टाइगर' (The White Tiger) किसके द्वारा लिखा गया है?](https://mocktest.gkget.com/question-answer/मैन-बुकर-पुरस्कार-विजेता-उपन्यास-द-व्हाइट-टाइगर-the-white-tiger-किसके-द्वारा-लिखा-गया-है--80ff904700fa435586ea57a8df3c7864?lang=hi)
-6. ['द सैटेनिक वर्सेज' (The Satanic Verses) नामक विवादास्पद उपन्यास किसने लिखा है?](https://mocktest.gkget.com/question-answer/द-सैटेनिक-वर्सेज-the-satanic-verses-नामक-विवादास्पद-उपन्यास-किसने-लिखा-है--c78011faa1ee403e94492b140a7ba3f9?lang=hi)
-7. [प्राचीन भारतीय पशु-कहानियों के संग्रह 'पंचतंत्र' (Panchatantra) के लेखक का श्रेय पारंपरिक रूप से किसे दिया जाता है?](https://mocktest.gkget.com/question-answer/प्राचीन-भारतीय-पशु-कहानियों-के-संग्रह-पंचतंत्र-panchatantra-के-लेखक-का-श्रेय-पारंपरिक-रूप-से-किसे-दि--301a00036b654c3ca8dd4fdea7d1e060?lang=hi)
-8. ['विंग्स ऑफ फायर' (Wings of Fire) किस भारतीय वैज्ञानिक और पूर्व राष्ट्रपति की प्रसिद्ध आत्मकथा है?](https://mocktest.gkget.com/question-answer/विंग्स-ऑफ-फायर-wings-of-fire-किस-भारतीय-वैज्ञानिक-और-पूर्व-राष्ट्रपति-की-प्रसिद्ध-आत्मकथा-है--ad844f094af245ab886eb514306f79e2?lang=hi)
-9. [प्रसिद्ध हिंदी उपन्यास 'राग दरबारी' के लेखक कौन हैं?](https://mocktest.gkget.com/question-answer/प्रसिद्ध-हिंदी-उपन्यास-राग-दरबारी-के-लेखक-कौन-हैं--396877ea9cc745949cba471d3870afc5?lang=hi)
-10. ['विंग्स ऑफ फायर' (Wings of Fire) किस पूर्व भारतीय राष्ट्रपति की आत्मकथा है?](https://mocktest.gkget.com/question-answer/विंग्स-ऑफ-फायर-wings-of-fire-किस-पूर्व-भारतीय-राष्ट्रपति-की-आत्मकथा-है--d2b83304d5a2403ba4f657d23e8bb19a?lang=hi)
+1. [Which of the following subjects is NOT typically devolved to Panchayats?](https://mocktest.gkget.com/question-answer/which-of-the-following-subjects-is-not-typically-devolved-to-panchayats--762338037040416793cbe19c9f1e352b?lang=hi)
+2. [नगरपालिका परिषद का अध्यक्ष कौन होता है?](https://mocktest.gkget.com/question-answer/नगरपालिका-परिषद-का-अध्यक्ष-कौन-होता-है--2638fa5c38cd4edd8ff45064efd3cd04?lang=hi)
+3. [Reservation of seats for Scheduled Castes and Scheduled Tribes in Panchayats and Municipalities is provided under which article?](https://mocktest.gkget.com/question-answer/reservation-of-seats-for-scheduled-castes-and-scheduled-tribes-in-panchayats-and-municipalities-is-p--932519ba4b0840f18ba4c79fdfcfd196?lang=hi)
+4. [नगरपालिकाओं के लिए वित्त आयोग की सिफारिशें कौन लागू करता है?](https://mocktest.gkget.com/question-answer/नगरपालिकाओं-के-लिए-वित्त-आयोग-की-सिफारिशें-कौन-लागू-करता-है--dbac6a1e0a6c4e85864808f28c4d9264?lang=hi)
+5. [निम्न में से कौन सा विषय 73वें संविधान संशोधन द्वारा पंचायतों को सौंपा गया है?](https://mocktest.gkget.com/question-answer/निम्न-में-से-कौन-सा-विषय-73वें-संविधान-संशोधन-द्वारा-पंचायतों-को-सौंपा-गया-है--161c85dd56d745c6ba7cfc2c41cb688d?lang=hi)
+6. [Which of these is NOT a type of urban local body?](https://mocktest.gkget.com/question-answer/which-of-these-is-not-a-type-of-urban-local-body--5de41ecfa8094f799a54bec839012d47?lang=hi)
+7. [निम्नलिखित में से कौन सी समिति पंचायती राज से संबंधित है?](https://mocktest.gkget.com/question-answer/निम्नलिखित-में-से-कौन-सी-समिति-पंचायती-राज-से-संबंधित-है--83bcb61ea72043e8b900987692bd0e73?lang=hi)
+8. [पंचायतों के चुनाव कराने का निर्णय कौन लेता है?](https://mocktest.gkget.com/question-answer/पंचायतों-के-चुनाव-कराने-का-निर्णय-कौन-लेता-है--f5766ebf6e8843548cfebb22cfdf00ce?lang=hi)
+9. [Which of the following is NOT a type of Municipality?](https://mocktest.gkget.com/question-answer/which-of-the-following-is-not-a-type-of-municipality--37f3f7b4b3414666b8dde5a6074ebe35?lang=hi)
+10. [Which article of the Indian Constitution defines the organization of village panchayats?](https://mocktest.gkget.com/question-answer/which-article-of-the-indian-constitution-defines-the-organization-of-village-panchayats--cf63621bd93e4ab7881236a4037ad0da?lang=hi)
 
 👉 **[सभी 20 प्रश्न और व्याख्या कार्ड देखने के लिए यहाँ क्लिक करें »](daily/2026-12-06.md)**
 
