@@ -9,29 +9,30 @@ Welcome to the official daily practice repository for **[GKGet (mocktest.gkget.c
 ### 🎯 Quick Links:
 - 🌐 **[GKGet Online Mock Tests Homepage](https://mocktest.gkget.com)**
 - 📚 **[SSC, Railway & UPSC Solved Questions](https://mocktest.gkget.com)**
-- 📝 **[Today's Full 20 Quiz Page (with Question Cards)](daily/2026-12-06.md)**
+- 📝 **[Today's Full 20 Quiz Page (with Question Cards)](daily/2026-12-07.md)**
 
 ---
 
-## 📅 आज के महत्वपूर्ण प्रश्न (6 December 2026)
+## 📅 आज के महत्वपूर्ण प्रश्न (7 December 2026)
 
-1. [Which of the following subjects is NOT typically devolved to Panchayats?](https://mocktest.gkget.com/question-answer/which-of-the-following-subjects-is-not-typically-devolved-to-panchayats--762338037040416793cbe19c9f1e352b?lang=hi)
-2. [नगरपालिका परिषद का अध्यक्ष कौन होता है?](https://mocktest.gkget.com/question-answer/नगरपालिका-परिषद-का-अध्यक्ष-कौन-होता-है--2638fa5c38cd4edd8ff45064efd3cd04?lang=hi)
-3. [Reservation of seats for Scheduled Castes and Scheduled Tribes in Panchayats and Municipalities is provided under which article?](https://mocktest.gkget.com/question-answer/reservation-of-seats-for-scheduled-castes-and-scheduled-tribes-in-panchayats-and-municipalities-is-p--932519ba4b0840f18ba4c79fdfcfd196?lang=hi)
-4. [नगरपालिकाओं के लिए वित्त आयोग की सिफारिशें कौन लागू करता है?](https://mocktest.gkget.com/question-answer/नगरपालिकाओं-के-लिए-वित्त-आयोग-की-सिफारिशें-कौन-लागू-करता-है--dbac6a1e0a6c4e85864808f28c4d9264?lang=hi)
-5. [निम्न में से कौन सा विषय 73वें संविधान संशोधन द्वारा पंचायतों को सौंपा गया है?](https://mocktest.gkget.com/question-answer/निम्न-में-से-कौन-सा-विषय-73वें-संविधान-संशोधन-द्वारा-पंचायतों-को-सौंपा-गया-है--161c85dd56d745c6ba7cfc2c41cb688d?lang=hi)
-6. [Which of these is NOT a type of urban local body?](https://mocktest.gkget.com/question-answer/which-of-these-is-not-a-type-of-urban-local-body--5de41ecfa8094f799a54bec839012d47?lang=hi)
-7. [निम्नलिखित में से कौन सी समिति पंचायती राज से संबंधित है?](https://mocktest.gkget.com/question-answer/निम्नलिखित-में-से-कौन-सी-समिति-पंचायती-राज-से-संबंधित-है--83bcb61ea72043e8b900987692bd0e73?lang=hi)
-8. [पंचायतों के चुनाव कराने का निर्णय कौन लेता है?](https://mocktest.gkget.com/question-answer/पंचायतों-के-चुनाव-कराने-का-निर्णय-कौन-लेता-है--f5766ebf6e8843548cfebb22cfdf00ce?lang=hi)
-9. [Which of the following is NOT a type of Municipality?](https://mocktest.gkget.com/question-answer/which-of-the-following-is-not-a-type-of-municipality--37f3f7b4b3414666b8dde5a6074ebe35?lang=hi)
-10. [Which article of the Indian Constitution defines the organization of village panchayats?](https://mocktest.gkget.com/question-answer/which-article-of-the-indian-constitution-defines-the-organization-of-village-panchayats--cf63621bd93e4ab7881236a4037ad0da?lang=hi)
+1. [फेरेल हेडी के अनुसार तुलनात्मक लोक प्रशासन (Comparative Public Administration) में निम्नलिखित में से कौन सा एक वैचारिक दृष्टिकोण नहीं है?](https://mocktest.gkget.com/question-answer/फेरेल-हेडी-के-अनुसार-तुलनात्मक-लोक-प्रशासन-comparative-public-administration-में-निम्नलिखित-में-से-क--899a0eb551ad4cb3bef66d245dd648b4?lang=hi)
+2. [निम्नलिखित में से कौन सा जीवाणु प्लेग का प्रेरक कारक (causative agent) है?](https://mocktest.gkget.com/question-answer/निम्नलिखित-में-से-कौन-सा-जीवाणु-प्लेग-का-प्रेरक-कारक-causative-agent-है--c73a16100f0d4f51be8ac5ce65d9656c?lang=hi)
+3. [2025 वीरता पुरस्कारों की घोषणाओं के संबंध में इन कथनों पर विचार करें: I. चरण- I (जनवरी 2025) सूची में कुल 33 शौर्य चक्रों को मंजूरी दी गई थी। II. इन पुरस्कारों की आधिकारिक घोषणा प्रधानमंत्री कार्यालय द्वारा की जाती है। निम्नलिखित में से कौन सा/से कथन सही है/हैं?](https://mocktest.gkget.com/question-answer/2025-वीरता-पुरस्कारों-की-घोषणाओं-के-संबंध-में-इन-कथनों-पर-विचार-करें-i-चरण-i-जनवरी-2025-सूची-में-कुल--6a2f79ff15d34c70b44e69d05ab9dd64?lang=hi)
+4. [पिछले तीन लगातार वित्तीय वर्षों से आयकर रिटर्न दाखिल नहीं करने वाले ग्राहक के लिए धारा 194N के तहत 'नकद निकासी पर TDS' के संबंध में निम्नलिखित में से कौन सा कथन सही है?](https://mocktest.gkget.com/question-answer/पिछले-तीन-लगातार-वित्तीय-वर्षों-से-आयकर-रिटर्न-दाखिल-नहीं-करने-वाले-ग्राहक-के-लिए-धारा-194n-के-तहत-न--50b567ff74a542d8bc2ff97c2705312c?lang=hi)
+5. [मानव शरीर में एलर्जी प्रतिक्रियाओं (allergic responses) के लिए मुख्य रूप से कौन सा एंटीबॉडी (इम्यूनोग्लोबुलिन) जिम्मेदार है?](https://mocktest.gkget.com/question-answer/मानव-शरीर-में-एलर्जी-प्रतिक्रियाओं-allergic-responses-के-लिए-मुख्य-रूप-से-कौन-सा-एंटीबॉडी-इम्यूनोग्ल--29ce3a277947423dba016234e527809d?lang=hi)
+6. [एक कॉर्पोरेट उधारकर्ता बैंक गारंटी के लिए एक अनुसूचित बैंक को 1,20,000 का कमीशन देता है। आयकर अधिनियम के अनुसार, इस लेनदेन पर लागू TDS दर और राशि क्या होगी यदि प्राप्तकर्ता एक बैंकिंग कंपनी है?](https://mocktest.gkget.com/question-answer/एक-कॉर्पोरेट-उधारकर्ता-बैंक-गारंटी-के-लिए-एक-अनुसूचित-बैंक-को-1-20-000-का-कमीशन-देता-है-आयकर-अधिनियम--59ed34553f66469184b0870ec0495de0?lang=hi)
+7. [तीन संख्याएँ जो एक-दूसरे के सह-अभाज्य (coprime) हैं, इस प्रकार हैं कि पहली दो का गुणनफल 221 है और अंतिम दो का गुणनफल 357 है। तीनों संख्याओं का औसत ज्ञात कीजिए।](https://mocktest.gkget.com/question-answer/तीन-संख्याएँ-जो-एक-दूसरे-के-सह-अभाज्य-coprime-हैं-इस-प्रकार-हैं-कि-पहली-दो-का-गुणनफल-221-है-और-अंतिम--de529915fd40488ebb8cc5fe8b4618b0?lang=hi)
+8. [प्रथम कश्मीर युद्ध (1947-1948) के दौरान स्कार्दू की ऐतिहासिक घेराबंदी (Siege of Skardu) मुख्य रूप से भारतीय सेना के खिलाफ किन बलों द्वारा की गई थी?](https://mocktest.gkget.com/question-answer/प्रथम-कश्मीर-युद्ध-1947-1948-के-दौरान-स्कार्दू-की-ऐतिहासिक-घेराबंदी-siege-of-skardu-मुख्य-रूप-से-भार--7a7a382c8e2d4af8a476584bbb3665d0?lang=hi)
+9. [दो व्यक्तियों की औसत आयु 40 वर्ष है। उनकी आयु का अनुपात 2:3 है। एक वर्ष बाद उनकी आयु का योग क्या होगा?](https://mocktest.gkget.com/question-answer/दो-व्यक्तियों-की-औसत-आयु-40-वर्ष-है-उनकी-आयु-का-अनुपात-2-3-है-एक-वर्ष-बाद-उनकी-आयु-का-योग-क्या-होगा--94161b39234f4e0fa0342f26c00b8be0?lang=hi)
+10. [अपशिष्ट निपटान के लिए भस्मक (Incinerator) का उपयोग करने का एक प्रमुख पर्यावरणीय नुकसान यह है कि यह उत्पन्न करता है:](https://mocktest.gkget.com/question-answer/अपशिष्ट-निपटान-के-लिए-भस्मक-incinerator-का-उपयोग-करने-का-एक-प्रमुख-पर्यावरणीय-नुकसान-यह-है-कि-यह-उत्--67b7d85cd7bc4801be2ec0fa6f8091d4?lang=hi)
 
-👉 **[सभी 20 प्रश्न और व्याख्या कार्ड देखने के लिए यहाँ क्लिक करें »](daily/2026-12-06.md)**
+👉 **[सभी 20 प्रश्न और व्याख्या कार्ड देखने के लिए यहाँ क्लिक करें »](daily/2026-12-07.md)**
 
 ---
 
 ## 🗂️ पिछले दिनों की प्रश्नोत्तरी (Daily Archive)
 
+- 📅 **[दैनिक प्रश्नोत्तरी - 2026-12-07](daily/2026-12-07.md)** (20 महत्वपूर्ण MCQs)
 - 📅 **[दैनिक प्रश्नोत्तरी - 2026-12-06](daily/2026-12-06.md)** (20 महत्वपूर्ण MCQs)
 - 📅 **[दैनिक प्रश्नोत्तरी - 2026-12-05](daily/2026-12-05.md)** (20 महत्वपूर्ण MCQs)
 - 📅 **[दैनिक प्रश्नोत्तरी - 2026-11-28](daily/2026-11-28.md)** (20 महत्वपूर्ण MCQs)
